@@ -1,0 +1,13 @@
+# Secrets & local config
+.env
+.streamlit/secrets.toml
+
+# Local database
+test.db
+*.db
+
+# Python / virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
